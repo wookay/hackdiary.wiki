@@ -1,4 +1,4 @@
-
+- staticfloat/Nettle.jl requires julia 0.4, fix for deprecated Array(T, dims), str.data https://github.com/staticfloat/Nettle.jl/pull/79
 
 
 ### etc
