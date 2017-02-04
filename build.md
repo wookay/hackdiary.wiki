@@ -7,6 +7,31 @@
 
 # build tensorflow-opencl
 ```
+tensorflow-opencl$ ./configure 
+Please specify the location of python. [Default is /usr/bin/python]: /usr/bin/python3
+Please specify optimization flags to use during compilation [Default is -march=native]: 
+Do you wish to use jemalloc as the malloc implementation? (Linux only) [Y/n] 
+jemalloc enabled on Linux
+Do you wish to build TensorFlow with Google Cloud Platform support? [y/N] 
+No Google Cloud Platform support will be enabled for TensorFlow
+Do you wish to build TensorFlow with Hadoop File System support? [y/N] 
+No Hadoop File System support will be enabled for TensorFlow
+Do you wish to build TensorFlow with the XLA just-in-time compiler (experimental)? [y/N] 
+No XLA support will be enabled for TensorFlow
+Found possible Python library paths:
+  /usr/local/lib/python3.5/dist-packages
+  /usr/lib/python3/dist-packages
+Please input the desired Python library path to use.  Default is [/usr/local/lib/python3.5/dist-packages]
+
+Using python library path: /usr/local/lib/python3.5/dist-packages
+Do you wish to build TensorFlow with OpenCL support? [y/N] Y
+OpenCL support will be enabled for TensorFlow
+Do you wish to build TensorFlow with CUDA support? [y/N] 
+No CUDA support will be enabled for TensorFlow
+Please specify which C++ compiler should be used as the host C++ compiler. [Default is ]: /usr/bin/clang++
+Please specify which C compiler should be used as the host C compiler. [Default is ]: /usr/bin/clang
+Please specify the location where ComputeCpp for SYCL 1.2 is installed. [Default is /usr/local/computecpp]: 
+
 $ bazel build -c opt --copt=-mavx --copt=-mavx2 --copt=-mfma --copt=-msse4.2 --config=sycl -k //tensorflow/tools/pip_package:build_pip_package
 
 $ bazel-bin/tensorflow/tools/pip_package/build_pip_package /tmp/tensorflow_pkg
