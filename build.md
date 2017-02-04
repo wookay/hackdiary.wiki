@@ -32,7 +32,7 @@ Please specify which C++ compiler should be used as the host C++ compiler. [Defa
 Please specify which C compiler should be used as the host C compiler. [Default is ]: /usr/bin/clang
 Please specify the location where ComputeCpp for SYCL 1.2 is installed. [Default is /usr/local/computecpp]: 
 
-$ bazel build -c opt --copt=-mavx --copt=-mavx2 --copt=-mfma --copt=-msse4.2 --config=sycl -k //tensorflow/tools/pip_package:build_pip_package
+$ bazel build --config=sycl //tensorflow/tools/pip_package:build_pip_package
 
 $ bazel-bin/tensorflow/tools/pip_package/build_pip_package /tmp/tensorflow_pkg
 
