@@ -48,7 +48,10 @@ W tensorflow/core/platform/cpu_feature_guard.cc:45] The TensorFlow library wasn'
 W tensorflow/core/platform/cpu_feature_guard.cc:45] The TensorFlow library wasn't compiled to use FMA instructions, but these are available on your machine and could speed up CPU computations.
 ```
 
-
+# tf wavenet
+```
+$ python3 train.py --data_dir=../vctk/sample --logdir=logdir
+```
 
 ```
 ➜  ~ python3
