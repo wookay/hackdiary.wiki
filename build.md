@@ -64,8 +64,7 @@ Type "help", "copyright", "credits" or "license" for more information.
 # build arrayfire
 
 ```
-$ cd build
-$ cmake .. -DCMAKE_BUILD_TYPE=Release  -DBUILD_CPU=OFF -DBUILD_OPENCL=ON
+$ sudo apt install libarrayfire-opencl3 
 ```
 
 # build julia
