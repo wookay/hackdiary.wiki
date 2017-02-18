@@ -19,9 +19,24 @@ sudo dpkg -i cuda-repo-ubuntu1604_8.0.61-1_amd64.deb
 sudo apt-get update
 sudo apt-get install cuda
 ```
-### cuDNN
+### cuDNN 5.1
 ```
 cuDNN v5.1 Library for Linux
 ```
 
+* .zshrc
+```
+export CUDA_HOME=$HOME/ipap/cuda
+```
+
+### python3
+```
+$ sudo apt install python3-pip
+$ virtualenv -p $(which python3) --system-site-packages virtualpython3
+```
+
 ### tf 1.0
+```
+$ source ~/ipap/tf/bin/activate
+(tf) aduc% pip3 install --upgrade tensorflow-gpu
+```
