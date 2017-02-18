@@ -1,0 +1,13 @@
+```sh
+cuda@aduc:~$ lspci | grep -i nvidia
+01:00.0 VGA compatible controller: NVIDIA Corporation GM200 [GeForce GTX 980 Ti] (rev a1)
+01:00.1 Audio device: NVIDIA Corporation Device 0fb0 (rev a1)
+```
+
+* https://developer.nvidia.com/cuda-downloads
+```sh
+sudo dpkg -i cuda-repo-ubuntu1604_8.0.61-1_amd64.deb
+sudo apt-get update
+sudo apt-get install cuda
+```
+
