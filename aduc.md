@@ -39,11 +39,11 @@ $ virtualenv -p $(which python3) --system-site-packages virtualpython3
 ### tf 1.0
 ```
 $ source ~/ipap/virtualpython3/bin/activate
-(tf) aduc% pip3 install --upgrade tensorflow-gpu
+(virtualpython3) aduc% pip3 install --upgrade tensorflow-gpu
 ```
 
 ```python3
-(tf) aduc% python3
+(virtualpython3) aduc% python3
 Python 3.5.2 (default, Nov 17 2016, 17:05:23) 
 [GCC 5.4.0 20160609] on linux
 Type "help", "copyright", "credits" or "license" for more information.
