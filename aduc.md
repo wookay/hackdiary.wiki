@@ -38,7 +38,7 @@ $ virtualenv -p $(which python3) --system-site-packages virtualpython3
 
 ### tf 1.0
 ```
-$ source ~/ipap/tf/bin/activate
+$ source ~/ipap/virtualpython3/bin/activate
 (tf) aduc% pip3 install --upgrade tensorflow-gpu
 ```
 
