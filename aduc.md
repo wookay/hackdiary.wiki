@@ -26,6 +26,7 @@ cuDNN v5.1 Library for Linux
 
 * .zshrc
 ```
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/cuda-8.0/targets/x86_64-linux/lib
 export CUDA_HOME=$HOME/ipap/cuda
 ```
 
