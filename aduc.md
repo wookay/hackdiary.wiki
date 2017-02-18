@@ -19,5 +19,9 @@ sudo dpkg -i cuda-repo-ubuntu1604_8.0.61-1_amd64.deb
 sudo apt-get update
 sudo apt-get install cuda
 ```
+### cuDNN
+```
+cuDNN v5.1 Library for Linux
+```
 
 ### tf 1.0
