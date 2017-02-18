@@ -1,4 +1,12 @@
+### drivers
 ```sh
+sudo add-apt-repository ppa:graphics-drivers/ppa
+sudo apt-get update
+sudo apt-get install nvidia-375
+```
+* reboot
+
+### cuda 8.0
 cuda@aduc:~$ lspci | grep -i nvidia
 01:00.0 VGA compatible controller: NVIDIA Corporation GM200 [GeForce GTX 980 Ti] (rev a1)
 01:00.1 Audio device: NVIDIA Corporation Device 0fb0 (rev a1)
@@ -11,3 +19,4 @@ sudo apt-get update
 sudo apt-get install cuda
 ```
 
+### tf 1.0
