@@ -58,7 +58,7 @@ I tensorflow/stream_executor/dso_loader.cc:135] successfully opened CUDA library
 ### arrayfire
 * https://github.com/arrayfire/arrayfire/wiki/Build-Instructions-for-Linux
 ```
-$ sudo apt-get install libopenblas-dev libfftw3-dev liblapacke-dev
+$ sudo apt-get install libopenblas-dev libfftw3-dev liblapacke-dev libfontconfig1-dev
 $ git clone https://github.com/arrayfire/arrayfire.git
 $ cd arrayfire
 $ git submodule init
