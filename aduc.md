@@ -55,3 +55,16 @@ I tensorflow/stream_executor/dso_loader.cc:135] successfully opened CUDA library
 I tensorflow/stream_executor/dso_loader.cc:135] successfully opened CUDA library libcurand.so.8.0 locally
 ```
 
+### arrayfire
+* https://github.com/arrayfire/arrayfire/wiki/Build-Instructions-for-Linux
+```
+$ sudo apt-get install libopenblas-dev libfftw3-dev liblapacke-dev
+$ git clone https://github.com/arrayfire/arrayfire.git
+$ cd arrayfire
+$ git submodule init
+$ git submodule update
+$ mkdir build
+$ cd build
+$ cmake .. -DCMAKE_BUILD_TYPE=Release -DBUILD_CUDA=ON
+$ make install
+```
