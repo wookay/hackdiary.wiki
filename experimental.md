@@ -1,0 +1,2 @@
+- https://github.com/carpedm20/visual-analogy-tensorflow
+- https://web.eecs.umich.edu/~honglak/nips2015-analogy.pdf
