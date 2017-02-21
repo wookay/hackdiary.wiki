@@ -1,1 +1,3 @@
-https://github.com/tensorflow/models/tree/master/transformer
+
+
+v Direct Feedback Alignment Provides Learning in Deep Neural Networks 
