@@ -1,19 +1,19 @@
 ### pkg set
 
 * l'audio
- - MFCC.jl
- - DSP.jl
- - SampledSignals.jl
+  - MFCC.jl
+  - DSP.jl
+  - SampledSignals.jl
 
 * métier
- - Cxx.jl
- - Clang.jl
+  - Cxx.jl
+  - Clang.jl
 
 * production
- - Flux.jl
- - DataFlow.jl
- - MacroTools.jl
+  - Flux.jl
+  - DataFlow.jl
+  - MacroTools.jl
 
 * plot
- - Plots.jl
- - (privé) Forge.jl
+  - Plots.jl
+  - (privé) Forge.jl
