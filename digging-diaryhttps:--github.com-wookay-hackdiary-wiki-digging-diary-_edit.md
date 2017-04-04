@@ -13,6 +13,6 @@
 ```
 ㅁ ㅌㅔㅋㅏㄹㄹ
 ㅗ       ㅡㅗ
-        ㄹ
+ㄴ       ㄹ
 ```
 - fast multipole method
