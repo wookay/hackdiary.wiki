@@ -16,4 +16,4 @@
 
 * plot
   - Plots.jl
-  - (privé) Forge.jl
+  - GLVisualize.jl
