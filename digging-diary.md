@@ -24,3 +24,6 @@
 ### 2017-04-05
 - FixedSizeArrays woo/compat_primarytype
 - GLVisualize woo/compat_julia06
+
+### 2017-04-06
+- StaticArrays
