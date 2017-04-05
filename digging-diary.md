@@ -19,6 +19,8 @@
 ㄴ       ㄹ
 ```
 - luxor
+- fast multipole method
 
 ### 2017-04-05
-- fast multipole method
+- FixedSizeArrays woo/compat_primarytype
+- GLVisualize woo/compat_julia06
