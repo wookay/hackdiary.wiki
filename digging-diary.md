@@ -26,4 +26,6 @@
 - GLVisualize woo/compat_julia06
 
 ### 2017-04-06
-- StaticArrays
+- Octo
+- minikube
+- pachyderm
